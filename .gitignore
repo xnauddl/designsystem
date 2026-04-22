@@ -1,0 +1,23 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Node
+node_modules/
+.next/
+out/
+dist/
+.env
+.env.local
+.env*.local
+
+# Sanity
+.sanity/
+
+# IDE
+.vscode/
+.idea/
+
+# Vercel
+.vercel/
